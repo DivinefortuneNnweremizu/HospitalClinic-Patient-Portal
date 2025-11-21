@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Medical History</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0"
+    />
+    <link rel="stylesheet" href="medical-history.css" />
+  </head>
+  <body>
+    <div class="patient-portal">
+      <!-- Navigation -->
+      <nav class="portal-nav">
+        <div class="nav-container">
+          <div class="nav-brand">
+            <span class="material-symbols-outlined">local_hospital</span>
+            <h1>Patient Portal</h1>
+          </div>
+          <div class="nav-tabs">
+            <a href="appointments.html" class="nav-tab">
+              <span class="material-symbols-outlined">calendar_month</span>
+              <span>Appointments</span>
+            </a>
+            <a href="prescriptions.html" class="nav-tab">
+              <span class="material-symbols-outlined">medication</span>
+              <span>Prescriptions</span>
+            </a>
+            <a href="medical-history.html" class="nav-tab active">
+              <span class="material-symbols-outlined">history</span>
+              <span>Medical History</span>
+            </a>
+          </div>
+        </div>
+      </nav>
+
+      <!-- Main Content -->
+      <main class="portal-content">
+        <div class="screen-header">
+          <h2>Medical History</h2>
+          <p>View your complete medical records and history</p>
+        </div>
+
+        <div class="medical-history-container">
+          <div class="history-controls">
+            <div class="filter-buttons">
+              <button class="filter-btn active">All Records</button>
+              <button class="filter-btn">
+                <span class="material-symbols-outlined">medical_services</span>
+                Visits
+              </button>
+              <button class="filter-btn">
+                <span class="material-symbols-outlined">science</span>
+                Tests
+              </button>
+              <button class="filter-btn">
+                <span class="material-symbols-outlined">surgical</span>
+                Procedures
+              </button>
+              <button class="filter-btn">
+                <span class="material-symbols-outlined">diagnosis</span>
+                Diagnoses
+              </button>
+              <button class="filter-btn">
+                <span class="material-symbols-outlined">vaccines</span>
+                Vaccines
+              </button>
+            </div>
+
+            <button class="btn-secondary">
+              <span class="material-symbols-outlined">download</span>
+              <span>Export History</span>
+            </button>
+          </div>
+
+          <div class="history-timeline">
+            <div class="timeline-line"></div>
+
+            <!-- Timeline Item 1 -->
+            <div class="timeline-item">
+              <div class="timeline-marker primary">
+                <span class="material-symbols-outlined">medical_services</span>
+              </div>
+
+              <div class="timeline-content">
+                <div class="history-card card">
+                  <div class="history-card-header">
+                    <div class="history-main-info">
+                      <div class="history-title-row">
+                        <h4>Annual Physical Examination</h4>
+                        <span class="type-badge type-visit">visit</span>
+                      </div>
+                      <div class="history-meta">
+                        <span class="history-date">
+                          <span class="material-symbols-outlined"
+                            >calendar_today</span
+                          >
+                          Oct 5, 2025
+                        </span>
+                        <span class="history-provider">
+                          <span class="material-symbols-outlined">person</span>
+                          Dr. Michael Chen
+                        </span>
+                      </div>
+                    </div>
+                    <button class="expand-btn" onclick="toggleExpand(this)">
+                      <span class="material-symbols-outlined">expand_more</span>
+                    </button>
+                  </div>
+
+                  <div class="history-card-body" style="display: none">
+                    <div class="history-detail-row">
+                      <span class="material-symbols-outlined">location_on</span>
+                      <div class="detail-content">
+                        <span class="detail-label">Location</span>
+                        <span class="detail-value">General Ward, Room 105</span>
+                      </div>
+                    </div>
+
+                    <div class="history-notes">
+                      <div class="notes-header">
+                        <span class="material-symbols-outlined"
+                          >description</span
+                        >
+                        <span>Notes</span>
+                      </div>
+                      <p>
+                        Routine checkup completed. All vitals normal. Blood
+                        pressure: 120/80. Weight: 165 lbs. Patient reports
+                        feeling well.
+                      </p>
+                    </div>
+
+                    <div class="attachments-section">
+                      <div class="attachments-header">
+                        <span class="material-symbols-outlined"
+                          >attach_file</span
+                        >
+                        <span>2 Attachments</span>
+                      </div>
+                      <div class="attachments-list">
+                        <div class="attachment-item">
+                          <span class="material-symbols-outlined"
+                            >insert_drive_file</span
+                          >
+                          <span>Document_1.pdf</span>
+                          <button class="btn-icon">
+                            <span class="material-symbols-outlined"
+                              >download</span
+                            >
+                          </button>
+                        </div>
+                        <div class="attachment-item">
+                          <span class="material-symbols-outlined"
+                            >insert_drive_file</span
+                          >
+                          <span>Document_2.pdf</span>
+                          <button class="btn-icon">
+                            <span class="material-symbols-outlined"
+                              >download</span
+                            >
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="history-actions">
+                      <button class="btn-text btn-text-primary">
+                        <span class="material-symbols-outlined">print</span>
+                        <span>Print</span>
+                      </button>
+                      <button class="btn-text btn-text-primary">
+                        <span class="material-symbols-outlined">share</span>
+                        <span>Share</span>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Timeline Item 2 -->
+            <div class="timeline-item">
+              <div class="timeline-marker secondary">
+                <span class="material-symbols-outlined">science</span>
+              </div>
+
+              <div class="timeline-content">
+                <div class="history-card card">
+                  <div class="history-card-header">
+                    <div class="history-main-info">
+                      <div class="history-title-row">
+                        <h4>Blood Test - Lipid Panel</h4>
+                        <span class="type-badge type-test">test</span>
+                      </div>
+                      <div class="history-meta">
+                        <span class="history-date">
+                          <span class="material-symbols-outlined"
+                            >calendar_today</span
+                          >
+                          Sep 28, 2025
+                        </span>
+                        <span class="history-provider">
+                          <span class="material-symbols-outlined">person</span>
+                          Dr. Sarah Johnson
+                        </span>
+                      </div>
+                    </div>
+                    <button class="expand-btn" onclick="toggleExpand(this)">
+                      <span class="material-symbols-outlined">expand_more</span>
+                    </button>
+                  </div>
+
+                  <div class="history-card-body" style="display: none">
+                    <div class="history-detail-row">
+                      <span class="material-symbols-outlined">location_on</span>
+                      <div class="detail-content">
+                        <span class="detail-label">Location</span>
+                        <span class="detail-value">Laboratory, Floor 2</span>
+                      </div>
+                    </div>
+
+                    <div class="history-notes">
+                      <div class="notes-header">
+                        <span class="material-symbols-outlined"
+                          >description</span
+                        >
+                        <span>Notes</span>
+                      </div>
+                      <p>
+                        Comprehensive lipid panel ordered. Results show
+                        cholesterol levels within normal range. LDL: 95 mg/dL,
+                        HDL: 55 mg/dL.
+                      </p>
+                    </div>
+
+                    <div class="attachments-section">
+                      <div class="attachments-header">
+                        <span class="material-symbols-outlined"
+                          >attach_file</span
+                        >
+                        <span>1 Attachment</span>
+                      </div>
+                      <div class="attachments-list">
+                        <div class="attachment-item">
+                          <span class="material-symbols-outlined"
+                            >insert_drive_file</span
+                          >
+                          <span>Document_1.pdf</span>
+                          <button class="btn-icon">
+                            <span class="material-symbols-outlined"
+                              >download</span
+                            >
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="history-actions">
+                      <button class="btn-text btn-text-primary">
+                        <span class="material-symbols-outlined">print</span>
+                        <span>Print</span>
+                      </button>
+                      <button class="btn-text btn-text-primary">
+                        <span class="material-symbols-outlined">share</span>
+                        <span>Share</span>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Timeline Item 3 -->
+            <div class="timeline-item">
+              <div class="timeline-marker accent">
+                <span class="material-symbols-outlined">surgical</span>
+              </div>
+
+              <div class="timeline-content">
+                <div class="history-card card">
+                  <div class="history-card-header">
+                    <div class="history-main-info">
+                      <div class="history-title-row">
+                        <h4>Minor Surgery - Skin Lesion Removal</h4>
+                        <span class="type-badge type-procedure">procedure</span>
+                      </div>
+                      <div class="history-meta">
+                        <span class="history-date">
+                          <span class="material-symbols-outlined"
+                            >calendar_today</span
+                          >
+                          Sep 15, 2025
+                        </span>
+                        <span class="history-provider">
+                          <span class="material-symbols-outlined">person</span>
+                          Dr. Emily Roberts
+                        </span>
+                      </div>
+                    </div>
+                    <button class="expand-btn" onclick="toggleExpand(this)">
+                      <span class="material-symbols-outlined">expand_more</span>
+                    </button>
+                  </div>
+
+                  <div class="history-card-body" style="display: none">
+                    <div class="history-detail-row">
+                      <span class="material-symbols-outlined">location_on</span>
+                      <div class="detail-content">
+                        <span class="detail-label">Location</span>
+                        <span class="detail-value"
+                          >Dermatology Clinic, Room 201</span
+                        >
+                      </div>
+                    </div>
+
+                    <div class="history-notes">
+                      <div class="notes-header">
+                        <span class="material-symbols-outlined"
+                          >description</span
+                        >
+                        <span>Notes</span>
+                      </div>
+                      <p>
+                        Benign lesion removed from left forearm. Procedure
+                        completed without complications. Stitches removed after
+                        10 days.
+                      </p>
+                    </div>
+
+                    <div class="attachments-section">
+                      <div class="attachments-header">
+                        <span class="material-symbols-outlined"
+                          >attach_file</span
+                        >
+                        <span>3 Attachments</span>
+                      </div>
+                      <div class="attachments-list">
+                        <div class="attachment-item">
+                          <span class="material-symbols-outlined"
+                            >insert_drive_file</span
+                          >
+                          <span>Document_1.pdf</span>
+                          <button class="btn-icon">
+                            <span class="material-symbols-outlined"
+                              >download</span
+                            >
+                          </button>
+                        </div>
+                        <div class="attachment-item">
+                          <span class="material-symbols-outlined"
+                            >insert_drive_file</span
+                          >
+                          <span>Document_2.pdf</span>
+                          <button class="btn-icon">
+                            <span class="material-symbols-outlined"
+                              >download</span
+                            >
+                          </button>
+                        </div>
+                        <div class="attachment-item">
+                          <span class="material-symbols-outlined"
+                            >insert_drive_file</span
+                          >
+                          <span>Document_3.pdf</span>
+                          <button class="btn-icon">
+                            <span class="material-symbols-outlined"
+                              >download</span
+                            >
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="history-actions">
+                      <button class="btn-text btn-text-primary">
+                        <span class="material-symbols-outlined">print</span>
+                        <span>Print</span>
+                      </button>
+                      <button class="btn-text btn-text-primary">
+                        <span class="material-symbols-outlined">share</span>
+                        <span>Share</span>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Timeline Item 4 -->
+            <div class="timeline-item">
+              <div class="timeline-marker danger">
+                <span class="material-symbols-outlined">diagnosis</span>
+              </div>
+
+              <div class="timeline-content">
+                <div class="history-card card">
+                  <div class="history-card-header">
+                    <div class="history-main-info">
+                      <div class="history-title-row">
+                        <h4>Hypertension Stage 1</h4>
+                        <span class="type-badge type-diagnosis">diagnosis</span>
+                      </div>
+                      <div class="history-meta">
+                        <span class="history-date">
+                          <span class="material-symbols-outlined"
+                            >calendar_today</span
+                          >
+                          Aug 20, 2025
+                        </span>
+                        <span class="history-provider">
+                          <span class="material-symbols-outlined">person</span>
+                          Dr. Sarah Johnson
+                        </span>
+                      </div>
+                    </div>
+                    <button class="expand-btn" onclick="toggleExpand(this)">
+                      <span class="material-symbols-outlined">expand_more</span>
+                    </button>
+                  </div>
+
+                  <div class="history-card-body" style="display: none">
+                    <div class="history-detail-row">
+                      <span class="material-symbols-outlined">location_on</span>
+                      <div class="detail-content">
+                        <span class="detail-label">Location</span>
+                        <span class="detail-value"
+                          >Cardiology Wing, Room 302</span
+                        >
+                      </div>
+                    </div>
+
+                    <div class="history-notes">
+                      <div class="notes-header">
+                        <span class="material-symbols-outlined"
+                          >description</span
+                        >
+                        <span>Notes</span>
+                      </div>
+                      <p>
+                        Patient diagnosed with Stage 1 hypertension. Prescribed
+                        Lisinopril 10mg daily. Advised lifestyle modifications
+                        including diet and exercise.
+                      </p>
+                    </div>
+
+                    <div class="history-actions">
+                      <button class="btn-text btn-text-primary">
+                        <span class="material-symbols-outlined">print</span>
+                        <span>Print</span>
+                      </button>
+                      <button class="btn-text btn-text-primary">
+                        <span class="material-symbols-outlined">share</span>
+                        <span>Share</span>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Timeline Item 5 -->
+            <div class="timeline-item">
+              <div class="timeline-marker success">
+                <span class="material-symbols-outlined">vaccines</span>
+              </div>
+
+              <div class="timeline-content">
+                <div class="history-card card">
+                  <div class="history-card-header">
+                    <div class="history-main-info">
+                      <div class="history-title-row">
+                        <h4>Influenza Vaccine</h4>
+                        <span class="type-badge type-vaccination"
+                          >vaccination</span
+                        >
+                      </div>
+                      <div class="history-meta">
+                        <span class="history-date">
+                          <span class="material-symbols-outlined"
+                            >calendar_today</span
+                          >
+                          Sep 1, 2025
+                        </span>
+                        <span class="history-provider">
+                          <span class="material-symbols-outlined">person</span>
+                          Nurse Jennifer Davis
+                        </span>
+                      </div>
+                    </div>
+                    <button class="expand-btn" onclick="toggleExpand(this)">
+                      <span class="material-symbols-outlined">expand_more</span>
+                    </button>
+                  </div>
+
+                  <div class="history-card-body" style="display: none">
+                    <div class="history-detail-row">
+                      <span class="material-symbols-outlined">location_on</span>
+                      <div class="detail-content">
+                        <span class="detail-label">Location</span>
+                        <span class="detail-value">Vaccination Center</span>
+                      </div>
+                    </div>
+
+                    <div class="history-notes">
+                      <div class="notes-header">
+                        <span class="material-symbols-outlined"
+                          >description</span
+                        >
+                        <span>Notes</span>
+                      </div>
+                      <p>
+                        Annual flu vaccine administered. No adverse reactions
+                        reported. Patient advised to monitor for any side
+                        effects.
+                      </p>
+                    </div>
+
+                    <div class="attachments-section">
+                      <div class="attachments-header">
+                        <span class="material-symbols-outlined"
+                          >attach_file</span
+                        >
+                        <span>1 Attachment</span>
+                      </div>
+                      <div class="attachments-list">
+                        <div class="attachment-item">
+                          <span class="material-symbols-outlined"
+                            >insert_drive_file</span
+                          >
+                          <span>Document_1.pdf</span>
+                          <button class="btn-icon">
+                            <span class="material-symbols-outlined"
+                              >download</span
+                            >
+                          </button>
+                        </div>
+                      </div>
+                    </div>
+
+                    <div class="history-actions">
+                      <button class="btn-text btn-text-primary">
+                        <span class="material-symbols-outlined">print</span>
+                        <span>Print</span>
+                      </button>
+                      <button class="btn-text btn-text-primary">
+                        <span class="material-symbols-outlined">share</span>
+                        <span>Share</span>
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+
+    <script>
+      function toggleExpand(button) {
+        const card = button.closest(".history-card");
+        const body = card.querySelector(".history-card-body");
+        const icon = button.querySelector(".material-symbols-outlined");
+
+        if (body.style.display === "none" || body.style.display === "") {
+          body.style.display = "flex";
+          icon.textContent = "expand_less";
+        } else {
+          body.style.display = "none";
+          icon.textContent = "expand_more";
+        }
+      }
+    </script>
+  </body>
+</html>

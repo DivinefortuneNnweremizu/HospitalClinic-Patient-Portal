@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Appointmaents</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0"
+    />
+    <link rel="stylesheet" href="appointments.css" />
+  </head>
+  <body>
+    <div class="patient-portal">
+      <!-- Navigation -->
+      <nav class="portal-nav">
+        <div class="nav-container">
+          <div class="nav-brand">
+            <span class="material-symbols-outlined">local_hospital</span>
+            <h1>Patient Portal</h1>
+          </div>
+          <div class="nav-tabs">
+            <a href="appointments.html" class="nav-tab active">
+              <span class="material-symbols-outlined">calendar_month</span>
+              <span>Appointments</span>
+            </a>
+            <a href="prescriptions.html" class="nav-tab">
+              <span class="material-symbols-outlined">medication</span>
+              <span>Prescriptions</span>
+            </a>
+            <a href="medical-history.html" class="nav-tab">
+              <span class="material-symbols-outlined">history</span>
+              <span>Medical History</span>
+            </a>
+          </div>
+        </div>
+      </nav>
+
+      <!-- Main Content -->
+      <main class="portal-content">
+        <div class="screen-header">
+          <h2>My Appointments</h2>
+          <p>View and manage your upcoming and past appointments</p>
+        </div>
+
+        <div class="appointment-list-container">
+          <div class="appointments-header">
+            <div class="header-actions">
+              <button class="btn-primary">
+                <span class="material-symbols-outlined">add</span>
+                <span>Schedule Appointment</span>
+              </button>
+              <button class="btn-secondary">
+                <span class="material-symbols-outlined">filter_list</span>
+                <span>Filter</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="appointments-grid">
+            <!-- Appointment Card 1 -->
+            <div class="appointment-card card">
+              <div class="appointment-header">
+                <div class="doctor-info">
+                  <div class="doctor-avatar">
+                    <span class="material-symbols-outlined">person</span>
+                  </div>
+                  <div class="doctor-details">
+                    <h3>Dr. Sarah Johnson</h3>
+                    <p class="specialty">Cardiologist</p>
+                  </div>
+                </div>
+                <span class="badge badge-scheduled">scheduled</span>
+              </div>
+
+              <div class="appointment-body">
+                <div class="appointment-info-row">
+                  <span class="material-symbols-outlined">calendar_today</span>
+                  <div class="info-content">
+                    <span class="info-label">Date</span>
+                    <span class="info-value">Fri, Oct 18, 2025</span>
+                  </div>
+                </div>
+
+                <div class="appointment-info-row">
+                  <span class="material-symbols-outlined">schedule</span>
+                  <div class="info-content">
+                    <span class="info-label">Time</span>
+                    <span class="info-value">10:00 AM</span>
+                  </div>
+                </div>
+
+                <div class="appointment-info-row">
+                  <span class="material-symbols-outlined">location_on</span>
+                  <div class="info-content">
+                    <span class="info-label">Location</span>
+                    <span class="info-value">Cardiology Wing, Room 302</span>
+                  </div>
+                </div>
+
+                <div class="appointment-info-row">
+                  <span class="material-symbols-outlined"
+                    >medical_services</span
+                  >
+                  <div class="info-content">
+                    <span class="info-label">Type</span>
+                    <span class="info-value">Follow-up</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="appointment-footer">
+                <button class="btn-text btn-text-primary">
+                  <span class="material-symbols-outlined">edit</span>
+                  <span>Reschedule</span>
+                </button>
+                <button class="btn-text btn-text-danger">
+                  <span class="material-symbols-outlined">cancel</span>
+                  <span>Cancel</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Appointment Card 2 -->
+            <div class="appointment-card card">
+              <div class="appointment-header">
+                <div class="doctor-info">
+                  <div class="doctor-avatar">
+                    <span class="material-symbols-outlined">person</span>
+                  </div>
+                  <div class="doctor-details">
+                    <h3>Dr. Michael Chen</h3>
+                    <p class="specialty">General Physician</p>
+                  </div>
+                </div>
+                <span class="badge badge-scheduled">scheduled</span>
+              </div>
+
+              <div class="appointment-body">
+                <div class="appointment-info-row">
+                  <span class="material-symbols-outlined">calendar_today</span>
+                  <div class="info-content">
+                    <span class="info-label">Date</span>
+                    <span class="info-value">Tue, Oct 15, 2025</span>
+                  </div>
+                </div>
+
+                <div class="appointment-info-row">
+                  <span class="material-symbols-outlined">schedule</span>
+                  <div class="info-content">
+                    <span class="info-label">Time</span>
+                    <span class="info-value">2:30 PM</span>
+                  </div>
+                </div>
+
+                <div class="appointment-info-row">
+                  <span class="material-symbols-outlined">location_on</span>
+                  <div class="info-content">
+                    <span class="info-label">Location</span>
+                    <span class="info-value">General Ward, Room 105</span>
+                  </div>
+                </div>
+
+                <div class="appointment-info-row">
+                  <span class="material-symbols-outlined"
+                    >medical_services</span
+                  >
+                  <div class="info-content">
+                    <span class="info-label">Type</span>
+                    <span class="info-value">Consultation</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="appointment-footer">
+                <button class="btn-text btn-text-primary">
+                  <span class="material-symbols-outlined">edit</span>
+                  <span>Reschedule</span>
+                </button>
+                <button class="btn-text btn-text-danger">
+                  <span class="material-symbols-outlined">cancel</span>
+                  <span>Cancel</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Appointment Card 3 -->
+            <div class="appointment-card card">
+              <div class="appointment-header">
+                <div class="doctor-info">
+                  <div class="doctor-avatar">
+                    <span class="material-symbols-outlined">person</span>
+                  </div>
+                  <div class="doctor-details">
+                    <h3>Dr. Emily Roberts</h3>
+                    <p class="specialty">Dermatologist</p>
+                  </div>
+                </div>
+                <span class="badge badge-completed">completed</span>
+              </div>
+
+              <div class="appointment-body">
+                <div class="appointment-info-row">
+                  <span class="material-symbols-outlined">calendar_today</span>
+                  <div class="info-content">
+                    <span class="info-label">Date</span>
+                    <span class="info-value">Sat, Oct 5, 2025</span>
+                  </div>
+                </div>
+
+                <div class="appointment-info-row">
+                  <span class="material-symbols-outlined">schedule</span>
+                  <div class="info-content">
+                    <span class="info-label">Time</span>
+                    <span class="info-value">11:00 AM</span>
+                  </div>
+                </div>
+
+                <div class="appointment-info-row">
+                  <span class="material-symbols-outlined">location_on</span>
+                  <div class="info-content">
+                    <span class="info-label">Location</span>
+                    <span class="info-value">Dermatology Clinic, Room 201</span>
+                  </div>
+                </div>
+
+                <div class="appointment-info-row">
+                  <span class="material-symbols-outlined"
+                    >medical_services</span
+                  >
+                  <div class="info-content">
+                    <span class="info-label">Type</span>
+                    <span class="info-value">Check-up</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="appointment-footer">
+                <button class="btn-text btn-text-primary">
+                  <span class="material-symbols-outlined">description</span>
+                  <span>View Report</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Appointment Card 4 -->
+            <div class="appointment-card card">
+              <div class="appointment-header">
+                <div class="doctor-info">
+                  <div class="doctor-avatar">
+                    <span class="material-symbols-outlined">person</span>
+                  </div>
+                  <div class="doctor-details">
+                    <h3>Dr. James Wilson</h3>
+                    <p class="specialty">Orthopedic Surgeon</p>
+                  </div>
+                </div>
+                <span class="badge badge-pending">pending</span>
+              </div>
+
+              <div class="appointment-body">
+                <div class="appointment-info-row">
+                  <span class="material-symbols-outlined">calendar_today</span>
+                  <div class="info-content">
+                    <span class="info-label">Date</span>
+                    <span class="info-value">Sun, Oct 20, 2025</span>
+                  </div>
+                </div>
+
+                <div class="appointment-info-row">
+                  <span class="material-symbols-outlined">schedule</span>
+                  <div class="info-content">
+                    <span class="info-label">Time</span>
+                    <span class="info-value">9:00 AM</span>
+                  </div>
+                </div>
+
+                <div class="appointment-info-row">
+                  <span class="material-symbols-outlined">location_on</span>
+                  <div class="info-content">
+                    <span class="info-label">Location</span>
+                    <span class="info-value">Orthopedic Center, Room 401</span>
+                  </div>
+                </div>
+
+                <div class="appointment-info-row">
+                  <span class="material-symbols-outlined"
+                    >medical_services</span
+                  >
+                  <div class="info-content">
+                    <span class="info-label">Type</span>
+                    <span class="info-value">Surgery Consultation</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="appointment-footer">
+                <button class="btn-text btn-text-primary">
+                  <span class="material-symbols-outlined">check_circle</span>
+                  <span>Confirm</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Appointment Card 5 -->
+            <div class="appointment-card card">
+              <div class="appointment-header">
+                <div class="doctor-info">
+                  <div class="doctor-avatar">
+                    <span class="material-symbols-outlined">person</span>
+                  </div>
+                  <div class="doctor-details">
+                    <h3>Dr. Lisa Anderson</h3>
+                    <p class="specialty">Pediatrician</p>
+                  </div>
+                </div>
+                <span class="badge badge-cancelled">cancelled</span>
+              </div>
+
+              <div class="appointment-body">
+                <div class="appointment-info-row">
+                  <span class="material-symbols-outlined">calendar_today</span>
+                  <div class="info-content">
+                    <span class="info-label">Date</span>
+                    <span class="info-value">Sat, Sep 28, 2025</span>
+                  </div>
+                </div>
+
+                <div class="appointment-info-row">
+                  <span class="material-symbols-outlined">schedule</span>
+                  <div class="info-content">
+                    <span class="info-label">Time</span>
+                    <span class="info-value">3:00 PM</span>
+                  </div>
+                </div>
+
+                <div class="appointment-info-row">
+                  <span class="material-symbols-outlined">location_on</span>
+                  <div class="info-content">
+                    <span class="info-label">Location</span>
+                    <span class="info-value">Pediatric Unit, Room 150</span>
+                  </div>
+                </div>
+
+                <div class="appointment-info-row">
+                  <span class="material-symbols-outlined"
+                    >medical_services</span
+                  >
+                  <div class="info-content">
+                    <span class="info-label">Type</span>
+                    <span class="info-value">Routine Check-up</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </main>
+    </div>
+  </body>
+</html>
